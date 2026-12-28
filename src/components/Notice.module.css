@@ -1,0 +1,14 @@
+.notice {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  padding: 3rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  text-align: center;
+}
+
+.notice h2 {
+  font-size: 1.125rem;
+}

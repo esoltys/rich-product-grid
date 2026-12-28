@@ -1,0 +1,27 @@
+.rating {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 0.375rem;
+  position: relative;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.stars {
+  color: transparent;
+  background: linear-gradient(
+    to right,
+    var(--star) var(--filled),
+    var(--border) var(--filled)
+  );
+  background-clip: text;
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+@media (forced-colors: active) {
+  .stars {
+    display: none;
+  }
+}
