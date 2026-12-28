@@ -2,13 +2,20 @@
 
 import { useState } from "react";
 import type { Product } from "@/lib/products";
+import type { GridBlock } from "./blocks";
 import { CategoryFilter } from "./CategoryFilter";
 import { ProductGridSkeleton } from "./ProductGrid";
 import { ProgressiveProductGrid } from "./ProgressiveProductGrid";
 import styles from "./ProductListing.module.css";
 
-/** A product grid that shoppers can narrow to one category. */
-export function ProductListing({ products }: { products: Product[] }) {
+/** A product grid with content blocks, which shoppers can narrow to one category. */
+export function ProductListing({
+  products,
+  blocks,
+}: {
+  products: Product[];
+  blocks: GridBlock[];
+}) {
   const [category, setCategory] = useState<string | null>(null);
 
   // Taken from the products themselves, so every category has at least one match.
@@ -31,7 +38,11 @@ export function ProductListing({ products }: { products: Product[] }) {
         </p>
       </div>
       {/* The key starts each category from its first page. */}
-      <ProgressiveProductGrid key={category} products={matching} />
+      <ProgressiveProductGrid
+        key={category}
+        products={matching}
+        blocks={blocks}
+      />
     </>
   );
 }

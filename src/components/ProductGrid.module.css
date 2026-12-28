@@ -18,6 +18,10 @@
   }
 }
 
+.block {
+  grid-column: 1 / -1;
+}
+
 .placeholder {
   /* The height of a tile: a square image plus the text and button. */
   aspect-ratio: 1;
@@ -29,7 +33,11 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .placeholder {
+  .block {
+  grid-column: 1 / -1;
+}
+
+.placeholder {
     animation: pulse 1.2s ease-in-out infinite alternate;
   }
 }
