@@ -3,7 +3,8 @@
 import { useState } from "react";
 import type { Product } from "@/lib/products";
 import { CategoryFilter } from "./CategoryFilter";
-import { ProductGrid, ProductGridSkeleton } from "./ProductGrid";
+import { ProductGridSkeleton } from "./ProductGrid";
+import { ProgressiveProductGrid } from "./ProgressiveProductGrid";
 import styles from "./ProductListing.module.css";
 
 /** A product grid that shoppers can narrow to one category. */
@@ -29,7 +30,8 @@ export function ProductListing({ products }: { products: Product[] }) {
           {matching.length} {matching.length === 1 ? "product" : "products"}
         </p>
       </div>
-      <ProductGrid products={matching} />
+      {/* The key starts each category from its first page. */}
+      <ProgressiveProductGrid key={category} products={matching} />
     </>
   );
 }
