@@ -1,0 +1,32 @@
+.filter {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.filter label {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.filter select {
+  min-width: 14rem;
+  padding: 0.5rem 2.25rem 0.5rem 0.75rem;
+  border: 1px solid var(--muted);
+  border-radius: 0.375rem;
+  color: inherit;
+  /* Browsers pin the built-in arrow to the edge, so draw one that lines up with the padding. */
+  appearance: none;
+  background:
+    linear-gradient(to top right, transparent 50%, currentColor 50%) right
+      1.125rem center / 0.375rem 0.375rem no-repeat,
+    linear-gradient(to top left, transparent 50%, currentColor 50%) right
+      0.75rem center / 0.375rem 0.375rem no-repeat,
+    var(--surface);
+  font: inherit;
+}
+
+@media (forced-colors: active) {
+  .filter select {
+    appearance: auto;
+  }
+}

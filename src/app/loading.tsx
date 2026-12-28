@@ -1,5 +1,5 @@
-import { ProductGridSkeleton } from "@/components/ProductGrid";
+import { ProductListingSkeleton } from "@/components/ProductListing";
 
 export default function Loading() {
-  return <ProductGridSkeleton />;
+  return <ProductListingSkeleton />;
 }
