@@ -1,0 +1,13 @@
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  /* The height of the filter, so nothing moves when loading ends. */
+  min-height: 4.25rem;
+}
+
+.count {
+  color: var(--muted);
+}

@@ -1,5 +1,5 @@
 import { Notice } from "@/components/Notice";
-import { ProductGrid } from "@/components/ProductGrid";
+import { ProductListing } from "@/components/ProductListing";
 import { getProducts } from "@/lib/products";
 
 export default async function Home() {
@@ -12,5 +12,5 @@ export default async function Home() {
       </Notice>
     );
   }
-  return <ProductGrid products={products} />;
+  return <ProductListing products={products} />;
 }
